@@ -1,6 +1,6 @@
 # apps-free — the app leaves Claude
 
-[![Your app set free: the app you made in Claude, now yours](guia/assets/banner-en.jpg)](https://inematds.github.io/apps-free/guia/en/)
+[![Your app set free: the app you made in Claude, now yours](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,14 +14,14 @@ the phone's home screen (PWA, an app you install from the page) and as a desktop
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/apps-free/guia/en/** · Live sample app: **https://inematds.github.io/apps-free/app/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/** · Live sample app: **https://linnoff88-dev.github.io/arckhe-apps-free/app/**
 
 ## Getting started (no coding)
 
 Open Claude Code or Codex in a new folder and paste:
 
 ```text
-Read the repository https://github.com/inematds/apps-free (README, PLAYBOOK.en.md, app/ and desktop/). I want to rebuild
+Read the repository https://github.com/linnoff88-dev/arckhe-apps-free (README, PLAYBOOK.en.md, app/ and desktop/). I want to rebuild
 as MY OWN app an app that I made in Claude. Here is the code (or the description): [PASTE HERE]. Follow the kit: (1) list
 what in the code depends on Claude (window.claude, window.storage, notifications and shortcuts through the Claude bridge);
 (2) replace each one with a piece of my own: data on my device with a backup button, notifications from the system itself,
@@ -39,9 +39,9 @@ More requests (data in an online database, calendar, publishing): [prompts/PEDID
 | What it is for | **your own app**, which you use every day | the **page shared by link** |
 | Where it runs | browser, phone (no signal) and computer (no internet) | on a computer or server of yours, opened by link |
 | Who uses it | you and whoever you give the app to | several people through the address, with versions and comments |
-| Link | this repository | [inematds/artefatos-livres](https://github.com/inematds/artefatos-livres) |
+| Link | this repository | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
 
-Before you leave: see what ties your app down in [The Claude /APPs trap](https://inematds.github.io/claudeapps-armadilha/guia/en/).
+Before you leave: see what ties your app down in [The Claude /APPs trap](https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/).
 
 ---
 
@@ -50,7 +50,7 @@ Before you leave: see what ties your app down in [The Claude /APPs trap](https:/
 The full manual, from empty folder to the app in all three places, is in **[PLAYBOOK.en.md](PLAYBOOK.en.md)**.
 
 ```bash
-git clone https://github.com/inematds/apps-free && cd apps-free
+git clone https://github.com/linnoff88-dev/arckhe-apps-free && cd apps-free
 
 # testes da lógica, do PWA e "nada do Claude no código" (9)
 node --test testes/app.test.js
@@ -94,10 +94,10 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 |---|---|---|---|
 | 1 | Sample app | `app/` + `desktop/` | 🧠 |
 | 2 | Tests | `node --test testes/app.test.js` → 9 OK; `testes/navegador.mjs` → 5 ok (with the internet cut off); `npm run smoke` → `ok Meus gastos` | ⚙️ |
-| 3 | Guide | `guia/index.html` (PT) → `inema-traduz` → `guia/en/`, `guia/es/`; independent reviewer | 🧠 |
+| 3 | Guide | `guia/index.html` (PT) → `arckhe-traduz` → `guia/en/`, `guia/es/`; independent reviewer | 🧠 |
 | 4 | Publish | `git push` (GitHub Pages via Actions publishes the guide and the app at `/app/`) + portal (`atualiza-portal`) | 🧠 |
 | 5 | Videos | explicavideo + r7ex reel on lives8; the embed goes into the `#video` of the 3 guides | 🧠 ⚙️ |
-| 6 | Telegram | topic in INEMA.VIBE with the link to the guide and the video | 🧠 |
+| 6 | Telegram | topic in ARCKHÉ AI.VIBE with the link to the guide and the video | 🧠 |
 | 7 | Use | the person pastes the request; the AI rebuilds their app following `PLAYBOOK.md` | 🤖 |
 
 ## Roadmap · Playbook · Kit
@@ -113,4 +113,4 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 
 ---
 
-Free kit from [INEMA.CLUB](https://inema.club).
+Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-free).

@@ -5,7 +5,7 @@ Cole no Claude Code ou no Codex, numa pasta sua. Nenhum pedido publica, cria con
 ## 1. Refazer o app do Claude como seu (o pedido do guia)
 
 ```text
-Leia o repositório https://github.com/inematds/apps-free (README, PLAYBOOK.md, app/ e desktop/). Quero refazer como
+Leia o repositório https://github.com/linnoff88-dev/arckhe-apps-free (README, PLAYBOOK.md, app/ e desktop/). Quero refazer como
 app MEU um app que eu fiz no Claude. Aqui está o código (ou a descrição): [COLE AQUI]. Siga o kit: (1) liste o que no
 código depende do Claude (window.claude, window.storage, avisos e atalhos pela ponte do Claude); (2) troque cada coisa
 por uma peça minha: dados no meu aparelho com botão de cópia, aviso do próprio sistema, e para a IA me mostre as opções

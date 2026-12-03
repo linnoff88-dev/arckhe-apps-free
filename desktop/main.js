@@ -12,7 +12,7 @@ let janela, bandeja;
 
 function criar() {
   janela = new BrowserWindow({
-    width: 480, height: 760, title: 'Meus gastos', icon: ICONE, backgroundColor: '#0c0c10', show: !SMOKE,
+    width: 480, height: 760, title: 'Meus gastos', icon: ICONE, backgroundColor: '#0a0a14', show: !SMOKE,
     webPreferences: { contextIsolation: true, sandbox: true },
   });
   janela.removeMenu();

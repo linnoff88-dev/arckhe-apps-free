@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-apps-free — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-apps-free/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-apps-free</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-apps-free/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-apps-free/guia/">Guia</a></div>
+<div class="wrap">
+<h1>apps-free — o app sai do Claude</h1>
+<p><a href="capa/capa.png">![Seu app livre: o app que você fez no Claude, agora seu</a>](https://linnoff88-dev.github.io/arckhe-apps-free/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<h2>O que é</h2>
+<p>O app que você instala pelo Claude ("Install as app") só abre com login, internet e o seu plano, e só existe no Claude</p>
+<p>Desktop. Este kit gratuito ensina a sua IA (Claude Code ou Codex) a refazer esse app como <strong>seu</strong>: no navegador, na tela</p>
+<p>do celular (PWA, app instalável pela página) e como programa de computador que abre sem internet (Electron). Os dados</p>
+<p>ficam no seu aparelho, com botão de cópia. Traz um app de exemplo funcionando nos três lugares ("Meus gastos"),</p>
+<p>pedidos prontos e o manual da pasta vazia ao app pronto.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo: <strong>https://linnoff88-dev.github.io/arckhe-apps-free/guia/</strong> · App de exemplo ao vivo: <strong>https://linnoff88-dev.github.io/arckhe-apps-free/app/</strong></p>
+<h2>Para começar (sem programar)</h2>
+<p>Abra o Claude Code ou o Codex numa pasta nova e cole:</p>
+<pre>
+Leia o repositório https://github.com/linnoff88-dev/arckhe-apps-free (README, PLAYBOOK.md, app/ e desktop/). Quero refazer como
+app MEU um app que eu fiz no Claude. Aqui está o código (ou a descrição): [COLE AQUI]. Siga o kit: (1) liste o que no
+código depende do Claude (window.claude, window.storage, avisos e atalhos pela ponte do Claude); (2) troque cada coisa
+por uma peça minha: dados no meu aparelho com botão de cópia, aviso do próprio sistema, e para a IA me mostre as opções
+e o custo de cada uma; (3) faça funcionar sem internet e prepare a versão de celular (PWA) e a de computador
+(Electron), como o app de exemplo do kit. Antes de começar, me mostre o plano e o custo de cada parte. Não publique
+nada, não crie conta e não gaste nada sem o meu sim.
+</pre>
+<p>Mais pedidos (dados em banco na internet, agenda, publicar): <a href="prompts/PEDIDOS.md">prompts/PEDIDOS.md</a>.</p>
+<h2>apps-free × Artefatos Livres</h2>
+<table>
+<tr><th></th><th>apps-free</th><th>Artefatos Livres</th></tr>
+<tr><th>Para quê</th><th>o **app seu**, que você usa todo dia</th><th>a **página compartilhada por link**</th></tr>
+<tr><th>Onde roda</th><th>navegador, celular (sem sinal) e computador (sem internet)</th><th>num computador ou servidor seu, aberto por link</th></tr>
+<tr><th>Quem usa</th><th>você e quem você der o app</th><th>várias pessoas pelo endereço, com versões e comentários</th></tr>
+<tr><th>Link</th><th>este repositório</th><th>[linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres)</th></tr>
+</table>
+<p>Antes de sair: veja o que prende o seu app em <a href="https://linnoff88-dev.github.io/arckhe-apps-free/guia/">A armadilha do /APPs do Claude</a>.</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<p>O manual completo, da pasta vazia ao app nos três lugares, está no <strong><a href="PLAYBOOK.md">PLAYBOOK.md</a></strong>.</p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-apps-free &amp;&amp; cd apps-free
+
+# testes da lógica, do PWA e &quot;nada do Claude no código&quot; (9)
+node --test testes/app.test.js
+
+# navegador de verdade: anota, recarrega, corta a internet e reabre (5 conferências; precisa do playwright)
+python3 -m http.server 18765 --bind 127.0.0.1 &amp;
+NODE_PATH=&lt;node_modules com playwright&gt; node testes/navegador.mjs http://127.0.0.1:18765/app/
+
+# programa de computador (Electron 33)
+cd desktop &amp;&amp; npm install &amp;&amp; npm start        # abre o app; Ctrl/Cmd+Shift+G mostra/esconde
+npm run smoke                                  # abre, confere a tela e fecha (grava &quot;ok Meus gastos&quot;)
+</pre>
+<h3>Como o app troca as peças do Claude</h3>
+<table>
+<tr><th>No app do Claude</th><th>No apps-free</th></tr>
+<tr><th>`window.storage` (dados no Claude, até 100 MB)</th><th>`localStorage` do aparelho + cópia JSON e planilha CSV</th></tr>
+<tr><th>aviso pela ponte do Claude</th><th>`Notification` do navegador ou do Electron</th></tr>
+<tr><th>atalho e barra de menus pela ponte</th><th>`globalShortcut` e `Tray` do Electron</th></tr>
+<tr><th>só abre online</th><th>service worker (`app/sw.js`) guarda o app no aparelho</th></tr>
+<tr><th>`window.claude.complete` (IA do plano)</th><th>a IA que você escolher, com custo próprio, ou nenhuma</th></tr>
+</table>
+<h3>Arquivos</h3>
+<table>
+<tr><th>Arquivo</th><th>O que é</th></tr>
+<tr><th>`app/`</th><th>o app de exemplo &quot;Meus gastos&quot; (HTML + JS, sem build): `logica.js` (contas, CSV, cópia), `app.js` (tela), `sw.js` (sem internet), `manifest.webmanifest` (instalar no celular)</th></tr>
+<tr><th>`desktop/`</th><th>o programa de computador (Electron): `main.js` abre o `app/` do disco, com bandeja e atalho</th></tr>
+<tr><th>`testes/app.test.js`</th><th>9 testes (node --test)</th></tr>
+<tr><th>`testes/navegador.mjs`</th><th>teste no Chromium com a internet cortada</th></tr>
+<tr><th>`prompts/PEDIDOS.md`</th><th>pedidos prontos</th></tr>
+<tr><th>`PLAYBOOK.md`</th><th>da pasta vazia ao app funcionando</th></tr>
+<tr><th>`guia/`</th><th>o guia (PT, `en/`, `es/`)</th></tr>
+</table>
+<h2>O processo, do início ao fim</h2>
+<p>🧠 sessão com o Nei · ⚙️ script · 🤖 IA da pessoa (Claude Code/Codex)</p>
+<table>
+<tr><th>#</th><th>Passo</th><th>Comando / o que acontece</th><th>Quem</th></tr>
+<tr><th>1</th><th>App de exemplo</th><th>`app/` + `desktop/`</th><th>🧠</th></tr>
+<tr><th>2</th><th>Testes</th><th>`node --test testes/app.test.js` → 9 OK; `testes/navegador.mjs` → 5 ok (com a internet cortada); `npm run smoke` → `ok Meus gastos`</th><th>⚙️</th></tr>
+<tr><th>3</th><th>Guia</th><th>`guia/index.html` (PT) → `arckhe-traduz` → `guia/en/`, `guia/es/`; revisor independente</th><th>🧠</th></tr>
+<tr><th>4</th><th>Publicar</th><th>`git push` (GitHub Pages via Actions publica o guia e o app em `/app/`) + portal (`atualiza-portal`)</th><th>🧠</th></tr>
+<tr><th>5</th><th>Vídeos</th><th>explicavideo + reel r7ex no lives8; o embed entra no `#video` dos 3 guias</th><th>🧠 ⚙️</th></tr>
+<tr><th>6</th><th>Telegram</th><th>tópico no ARCKHÉ AI.VIBE com o link do guia e do vídeo</th><th>🧠</th></tr>
+<tr><th>7</th><th>Usar</th><th>a pessoa cola o pedido; a IA refaz o app dela seguindo o `PLAYBOOK.md`</th><th>🤖</th></tr>
+</table>
+<h2>Roadmap · Playbook · Kit</h2>
+<ul>
+<li><strong>Roadmap</strong> (entender): o guia.</li>
+<li><strong>Playbook</strong> (construir): <a href="PLAYBOOK.md">PLAYBOOK.md</a>.</li>
+<li><strong>Kit</strong> (funcional): <code>app/</code>, <code>desktop/</code> e <code>testes/</code>.</li>
+</ul>
+<h2>Testado e não testado (29/11/2026)</h2>
+<ul>
+<li>Testado: 9 testes da lógica; navegador Chromium com a internet cortada; Electron 33 no Linux (smoke).</li>
+<li>Não testado: Windows e Mac, celular físico (Android/iPhone), Supabase e Composio (opcionais, descritos nos pedidos).</li>
+</ul>
+<p>---</p>
+<p>Kit grátis do <a href="https://linnoff88-dev.github.io/arckhe-apps-free">ARCKHÉ AI</a>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-apps-free">arckhe-apps-free</a></div>
+</body>
+</html>

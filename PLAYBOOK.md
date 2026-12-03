@@ -53,7 +53,7 @@ apps-free/
 ### Passo 1 — Pegue o kit · 🧠 você
 
 ```bash
-git clone https://github.com/inematds/apps-free ~/projetos/meu-app && cd ~/projetos/meu-app
+git clone https://github.com/linnoff88-dev/arckhe-apps-free ~/projetos/meu-app && cd ~/projetos/meu-app
 node --test testes/app.test.js
 ```
 Conferência: `ℹ pass 9` e `ℹ fail 0`.
@@ -164,5 +164,5 @@ Não há serviço rodando: o app é estático. O que roda sozinho:
 ## 7. Próximos passos
 
 - Troque o "Meus gastos" pelo seu app (passo 2) e mantenha os testes passando.
-- Página que várias pessoas usam por link, com versões e comentários: [Artefatos Livres](https://github.com/inematds/artefatos-livres).
-- Antes de tirar um app do Claude, veja o que o prende: [claudeapps-armadilha](https://github.com/inematds/claudeapps-armadilha).
+- Página que várias pessoas usam por link, com versões e comentários: [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
+- Antes de tirar um app do Claude, veja o que o prende: [claudeapps-armadilha](https://github.com/linnoff88-dev/claudeapps-armadilha).

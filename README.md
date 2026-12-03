@@ -1,6 +1,6 @@
 # apps-free — o app sai do Claude
 
-[![Seu app livre: o app que você fez no Claude, agora seu](guia/assets/banner.jpg)](https://inematds.github.io/apps-free/guia/)
+[![Seu app livre: o app que você fez no Claude, agora seu](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,14 +14,14 @@ pedidos prontos e o manual da pasta vazia ao app pronto.
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/apps-free/guia/** · App de exemplo ao vivo: **https://inematds.github.io/apps-free/app/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-apps-free/guia/** · App de exemplo ao vivo: **https://linnoff88-dev.github.io/arckhe-apps-free/app/**
 
 ## Para começar (sem programar)
 
 Abra o Claude Code ou o Codex numa pasta nova e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/apps-free (README, PLAYBOOK.md, app/ e desktop/). Quero refazer como
+Leia o repositório https://github.com/linnoff88-dev/arckhe-apps-free (README, PLAYBOOK.md, app/ e desktop/). Quero refazer como
 app MEU um app que eu fiz no Claude. Aqui está o código (ou a descrição): [COLE AQUI]. Siga o kit: (1) liste o que no
 código depende do Claude (window.claude, window.storage, avisos e atalhos pela ponte do Claude); (2) troque cada coisa
 por uma peça minha: dados no meu aparelho com botão de cópia, aviso do próprio sistema, e para a IA me mostre as opções
@@ -39,9 +39,9 @@ Mais pedidos (dados em banco na internet, agenda, publicar): [prompts/PEDIDOS.md
 | Para quê | o **app seu**, que você usa todo dia | a **página compartilhada por link** |
 | Onde roda | navegador, celular (sem sinal) e computador (sem internet) | num computador ou servidor seu, aberto por link |
 | Quem usa | você e quem você der o app | várias pessoas pelo endereço, com versões e comentários |
-| Link | este repositório | [inematds/artefatos-livres](https://github.com/inematds/artefatos-livres) |
+| Link | este repositório | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
 
-Antes de sair: veja o que prende o seu app em [A armadilha do /APPs do Claude](https://inematds.github.io/claudeapps-armadilha/guia/).
+Antes de sair: veja o que prende o seu app em [A armadilha do /APPs do Claude](https://linnoff88-dev.github.io/arckhe-apps-free/guia/).
 
 ---
 
@@ -50,7 +50,7 @@ Antes de sair: veja o que prende o seu app em [A armadilha do /APPs do Claude](h
 O manual completo, da pasta vazia ao app nos três lugares, está no **[PLAYBOOK.md](PLAYBOOK.md)**.
 
 ```bash
-git clone https://github.com/inematds/apps-free && cd apps-free
+git clone https://github.com/linnoff88-dev/arckhe-apps-free && cd apps-free
 
 # testes da lógica, do PWA e "nada do Claude no código" (9)
 node --test testes/app.test.js
@@ -94,10 +94,10 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 |---|---|---|---|
 | 1 | App de exemplo | `app/` + `desktop/` | 🧠 |
 | 2 | Testes | `node --test testes/app.test.js` → 9 OK; `testes/navegador.mjs` → 5 ok (com a internet cortada); `npm run smoke` → `ok Meus gastos` | ⚙️ |
-| 3 | Guia | `guia/index.html` (PT) → `inema-traduz` → `guia/en/`, `guia/es/`; revisor independente | 🧠 |
+| 3 | Guia | `guia/index.html` (PT) → `arckhe-traduz` → `guia/en/`, `guia/es/`; revisor independente | 🧠 |
 | 4 | Publicar | `git push` (GitHub Pages via Actions publica o guia e o app em `/app/`) + portal (`atualiza-portal`) | 🧠 |
 | 5 | Vídeos | explicavideo + reel r7ex no lives8; o embed entra no `#video` dos 3 guias | 🧠 ⚙️ |
-| 6 | Telegram | tópico no INEMA.VIBE com o link do guia e do vídeo | 🧠 |
+| 6 | Telegram | tópico no ARCKHÉ AI.VIBE com o link do guia e do vídeo | 🧠 |
 | 7 | Usar | a pessoa cola o pedido; a IA refaz o app dela seguindo o `PLAYBOOK.md` | 🤖 |
 
 ## Roadmap · Playbook · Kit
@@ -113,4 +113,4 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 
 ---
 
-Kit grátis do [INEMA.CLUB](https://inema.club).
+Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-free).
