@@ -1,6 +1,6 @@
 # apps-free — la app sale de Claude
 
-[![Tu app libre: la app que hiciste en Claude, ahora tuya](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/es/)
+[![Tu app libre: la app que hiciste en Claude, ahora tuya](https://linnoff88-dev.github.io/arckhe-apps-free/guia/)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -39,7 +39,7 @@ Más pedidos (datos en una base de datos en internet, agenda, publicar): [prompt
 | Para qué | la **app tuya**, que usas todos los días | la **página compartida por enlace** |
 | Dónde funciona | navegador, celular (sin señal) y computadora (sin internet) | en una computadora o servidor tuyo, abierta por enlace |
 | Quién la usa | tú y a quien le des la app | varias personas desde la dirección, con versiones y comentarios |
-| Enlace | este repositorio | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Enlace | este repositorio | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 Antes de salir: mira qué ata tu app en [La trampa del /APPs de Claude](https://linnoff88-dev.github.io/arckhe-apps-free/guia/es/).
 

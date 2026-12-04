@@ -1,6 +1,6 @@
 # apps-free — the app leaves Claude
 
-[![Your app set free: the app you made in Claude, now yours](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/)
+[![Your app set free: the app you made in Claude, now yours](https://linnoff88-dev.github.io/arckhe-apps-free/guia/)](https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -39,7 +39,7 @@ More requests (data in an online database, calendar, publishing): [prompts/PEDID
 | What it is for | **your own app**, which you use every day | the **page shared by link** |
 | Where it runs | browser, phone (no signal) and computer (no internet) | on a computer or server of yours, opened by link |
 | Who uses it | you and whoever you give the app to | several people through the address, with versions and comments |
-| Link | this repository | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Link | this repository | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 Before you leave: see what ties your app down in [The Claude /APPs trap](https://linnoff88-dev.github.io/arckhe-apps-free/guia/en/).
 

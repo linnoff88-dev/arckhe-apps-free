@@ -39,7 +39,7 @@ Mais pedidos (dados em banco na internet, agenda, publicar): [prompts/PEDIDOS.md
 | Para quê | o **app seu**, que você usa todo dia | a **página compartilhada por link** |
 | Onde roda | navegador, celular (sem sinal) e computador (sem internet) | num computador ou servidor seu, aberto por link |
 | Quem usa | você e quem você der o app | várias pessoas pelo endereço, com versões e comentários |
-| Link | este repositório | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Link | este repositório | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 Antes de sair: veja o que prende o seu app em [A armadilha do /APPs do Claude](https://linnoff88-dev.github.io/arckhe-apps-free/guia/).
 

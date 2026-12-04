@@ -164,5 +164,5 @@ Não há serviço rodando: o app é estático. O que roda sozinho:
 ## 7. Próximos passos
 
 - Troque o "Meus gastos" pelo seu app (passo 2) e mantenha os testes passando.
-- Página que várias pessoas usam por link, com versões e comentários: [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
-- Antes de tirar um app do Claude, veja o que o prende: [claudeapps-armadilha](https://github.com/linnoff88-dev/claudeapps-armadilha).
+- Página que várias pessoas usam por link, com versões e comentários: [Artefatos Livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres).
+- Antes de tirar um app do Claude, veja o que o prende: [claudeapps-armadilha](https://github.com/linnoff88-dev/arckhe-claudeapps-armadilha).

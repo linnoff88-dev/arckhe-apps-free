@@ -164,5 +164,5 @@ There is no service running: the app is static. What runs on its own:
 ## 7. Next steps
 
 - Swap "Meus gastos" for your app (step 2) and keep the tests passing.
-- A page that several people use through a link, with versions and comments: [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
-- Before taking an app out of Claude, see what ties it there: [claudeapps-armadilha](https://github.com/linnoff88-dev/claudeapps-armadilha).
+- A page that several people use through a link, with versions and comments: [Artefatos Livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres).
+- Before taking an app out of Claude, see what ties it there: [claudeapps-armadilha](https://github.com/linnoff88-dev/arckhe-claudeapps-armadilha).
