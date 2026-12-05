@@ -1,7 +1,7 @@
 {
   "name": "Meus gastos",
   "short_name": "Gastos",
-  "description": "Seus gastos no seu aparelho. Funciona sem internet. Exemplo do kit apps-free (INEMA).",
+  "description": "Seus gastos no seu aparelho. Funciona sem internet. Exemplo do kit apps-free (ARCKHÉ).",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
