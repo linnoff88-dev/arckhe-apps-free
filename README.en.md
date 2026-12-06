@@ -113,4 +113,4 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 
 ---
 
-Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-free).
+Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-free/).
